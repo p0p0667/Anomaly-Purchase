@@ -15,8 +15,8 @@ Anomaly Purchase is a grim, retro-styled survival shopkeeping game for Windows, 
 ## By day: the shop
 
 - **Trade** with stalkers, factions and strangers. Sell, haggle or turn them away.
-- **Rebuild** the place: generator, electric light, workshop, vodka still, mushroom beds in the cellar.
-- **Listen** to the radio, read your notes, and decide who gets to hide in your cellar.
+- **Rebuild** the place: generator, electric light, workshop, vodka still, mushroom beds in the attic.
+- **Listen** to the radio, read your notes, and decide who gets to hide in your attic.
 - **Pay** Kasyan of the Syndicate every Sunday. The rent only goes up.
 
 ## By night: your choice
