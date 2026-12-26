@@ -40,7 +40,7 @@ The demo covers the first two weeks.
 2. Extract the **whole** zip. The game does not run from inside it.
 3. Start `AnomalyPurchase.exe`.
 
-You need 64-bit Windows and about 540 MB of free space. The game is not code-signed, so Windows SmartScreen may show a warning the first time you start it.
+You need 64-bit Windows and about 470 MB of free space. The game is not code-signed, so Windows SmartScreen may show a warning the first time you start it.
 
 ## Controls
 
@@ -72,7 +72,6 @@ The game contains blood and gore, and depicts alcohol and smoking.
 - Game by MrPopo, Anomalous Games Studio.
 - Most models and textures come from [Poly Haven](https://polyhaven.com) (CC0). Characters and base animation come from Unreal Engine sample content.
 - Made with Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
-- Uses the NVIDIA RTX SDK, including DLSS. NVIDIA RTX™ is provided by NVIDIA Corporation.
 - Portions of this software are copyright © The FreeType Project (www.freetype.org). All rights reserved.
 
 This repository holds the game's page and downloads. The source code is not published here.
