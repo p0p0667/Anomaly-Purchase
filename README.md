@@ -1,5 +1,7 @@
 # Anomaly Purchase
 
+![Anomaly Purchase: the lit shop window in the snow, with the masked shopkeeper serving a stalker](screenshots/title.jpg)
+
 **Keep shop by day. Cross the wire by night. Pay the rent on Sunday.**
 
 Behind the shop the Zone begins. It ate a town in one night, and it is still hungry. Your father used to trade here, and now the counter, and the rent that comes with it, are yours.
