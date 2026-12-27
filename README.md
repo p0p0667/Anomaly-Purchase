@@ -10,18 +10,19 @@ Anomaly Purchase is a grim, retro-styled survival shopkeeping game for Windows, 
 
 ### [⬇ Download the free demo](https://github.com/p0p0667/Anomaly-Purchase/releases/latest)
 
-![The shop in the evening, with a customer at the window](screenshots/shop.jpg)
+![The shop, with a customer at the window and the box where you trade](screenshots/shop.jpg)
 
 ## By day: the shop
 
-- **Trade** with stalkers, factions and strangers. Sell, haggle or turn them away.
+- **Trade** with stalkers, factions and strangers. Pick what and how much, name your own price, and read their face for your chances.
 - **Rebuild** the place: generator, electric light, workshop, vodka still, mushroom beds in the attic.
 - **Listen** to the radio, read your notes, and decide who gets to hide in your attic.
 - **Pay** Kasyan of the Syndicate every Sunday. The rent only goes up.
 
 ## By night: your choice
 
-- **Scavenge** villages laid out at random. Search houses, pick locks, climb through windows, and get back to the camp fire before the Zone gets you.
+- **Scavenge** villages, city streets, forest, ice and river crossings, laid out at random. Search houses, pick locks, climb through windows, and get back to the camp fire before the Zone gets you.
+- **Sneak** past the mutants on their rounds. They only come once they notice you.
 - **Fight** mutants and bandits with pistols, shotguns, blades, grenades and molotovs.
 - **Steal artifacts** from inside rings of anomalies that can kill you in a second.
 - **Fish** from the old bridge. Not everything on the line is a fish.
@@ -31,6 +32,7 @@ Anomaly Purchase is a grim, retro-styled survival shopkeeping game for Windows, 
 |---|---|
 | ![A molotov burning in a village at night](screenshots/night.jpg) | ![Five kinds of anomaly striking at once](screenshots/anomalies.jpg) |
 | ![Fishing from the bridge at night](screenshots/bridge.jpg) | ![A page of the comic book opening](screenshots/intro.jpg) |
+| ![A truck and a cabin in the forest at night](screenshots/forest.jpg) | ![Boats and a truck frozen into a lake](screenshots/ice.jpg) |
 
 *Screenshots were taken during development, so small details may differ from the demo.*
 
@@ -54,6 +56,7 @@ You need 64-bit Windows and about 470 MB of free space. The game is not code-sig
 | 1, 2, 3 | Shop: sell, haggle, refuse |
 | Tab | Shop: storage box |
 | W A S D, Shift | Night: walk, sprint |
+| Ctrl | Night: sneak |
 | Space / C | Night: jump, vault or climb / dodge roll |
 | E | Search, pick up, open doors |
 | R / H / T | Reload / heal / treat radiation |
