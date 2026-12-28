@@ -22,17 +22,19 @@ Anomaly Purchase is a grim, retro-styled survival shopkeeping game for Windows, 
 ## By night: your choice
 
 - **Scavenge** villages, city streets, forest, ice and river crossings, laid out at random. Search houses, pick locks, climb through windows, and get back to the camp fire before the Zone gets you.
-- **Sneak** past the mutants on their rounds. They only come once they notice you.
+- **Sneak** past the mutants on their rounds. They only come once they notice you, and you cannot see what is behind you.
+- **Defend** the shop when a raid comes, or lead somebody through the Zone.
 - **Fight** mutants and bandits with pistols, shotguns, blades, grenades and molotovs.
 - **Steal artifacts** from inside rings of anomalies that can kill you in a second.
-- **Fish** from the old bridge. Not everything on the line is a fish.
+- **Fish** from the old bridge, a lake jetty, the warm cooling canal or a flooded village. Not everything on the line is a fish.
 - **Sleep**, if you dare. Something may come to the door.
 
 | | |
 |---|---|
 | ![A molotov burning in a village at night](screenshots/night.jpg) | ![Five kinds of anomaly striking at once](screenshots/anomalies.jpg) |
 | ![Fishing from the bridge at night](screenshots/bridge.jpg) | ![A page of the comic book opening](screenshots/intro.jpg) |
-| ![A truck and a cabin in the forest at night](screenshots/forest.jpg) | ![Boats and a truck frozen into a lake](screenshots/ice.jpg) |
+| ![Fishing in a flooded village under the moon](screenshots/flooded_village.jpg) | ![A truck and a cabin in the forest at night](screenshots/forest.jpg) |
+| ![Boats and a truck frozen into a lake](screenshots/ice.jpg) | |
 
 *Screenshots were taken during development, so small details may differ from the demo.*
 
